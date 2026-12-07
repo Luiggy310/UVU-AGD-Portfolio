@@ -1,6 +1,6 @@
 //Maya ASCII 2026 scene
 //Name: Greenhouse.ma
-//Last modified: Fri, Dec 04, 2026 11:59:37 PM
+//Last modified: Sat, Dec 05, 2026 09:44:29 PM
 //Codeset: 1252
 requires maya "2026";
 requires "stereoCamera" "10.0";
@@ -12,19 +12,19 @@ fileInfo "product" "Maya 2026";
 fileInfo "version" "2026";
 fileInfo "cutIdentifier" "202607282326-107b4e8809";
 fileInfo "osv" "Windows 11 Home v2009 (Build: 26300)";
-fileInfo "UUID" "AE9074E2-4BC9-A1BE-416F-28B061F12BE9";
+fileInfo "UUID" "87439AC6-425C-C6F0-4D8F-1E9B898D64DD";
 createNode transform -s -n "persp";
 	rename -uid "328B91B3-49AF-ECBF-866A-A4957253DDD3";
 	setAttr ".v" no;
-	setAttr ".t" -type "double3" -24.481567130072751 20.011369905058917 31.758417965305718 ;
-	setAttr ".r" -type "double3" -23.399999999978039 -37.999999999999957 -1.0090454562028913e-15 ;
+	setAttr ".t" -type "double3" 0.44233553556445593 2.9982038549524441 3.6187052680967504 ;
+	setAttr ".r" -type "double3" -15.599999999977046 109.19999999999898 0 ;
 	setAttr ".rp" -type "double3" 4.4408920985006262e-16 8.8817841970012523e-16 0 ;
 	setAttr ".rpt" -type "double3" -9.4422249461848668e-16 -2.8241520390806011e-15 -1.967966603052639e-15 ;
 createNode camera -s -n "perspShape" -p "persp";
 	rename -uid "73F4EB2B-4529-E2CE-1822-348BD3CE429F";
 	setAttr -k off ".v" no;
 	setAttr ".fl" 34.999999999999979;
-	setAttr ".coi" 39.63549126374788;
+	setAttr ".coi" 1.4911426847601295;
 	setAttr ".imn" -type "string" "persp";
 	setAttr ".den" -type "string" "persp_depth";
 	setAttr ".man" -type "string" "persp_mask";
@@ -83543,15 +83543,15 @@ createNode mesh -n "Seedling5Shape" -p "Seedling5";
 		307 0 ;
 	setAttr ".hfd" -type "dataPolyComponent" Index_Data Face 0 ;
 createNode lightLinker -s -n "lightLinker1";
-	rename -uid "37A8B4AA-4BD9-0517-BC97-0FABF8D060E0";
+	rename -uid "F1E96CC9-4073-C606-A639-75B4EAF26C5E";
 	setAttr -s 27 ".lnk";
 	setAttr -s 27 ".slnk";
 createNode shapeEditorManager -n "shapeEditorManager";
-	rename -uid "940A213C-4609-4970-FB32-14AD0488D131";
+	rename -uid "5A253407-48E2-A043-F5A2-60A259514C18";
 createNode poseInterpolatorManager -n "poseInterpolatorManager";
-	rename -uid "9A1E0FC1-4BDB-BFB9-B1BA-CFB9E9528F7B";
+	rename -uid "B52D2B48-46F8-DE02-4D82-01AFF5C21F91";
 createNode displayLayerManager -n "layerManager";
-	rename -uid "08B5E43C-4E42-4702-3DE9-A78F66659B70";
+	rename -uid "E6C99B75-40BF-D74D-2033-DA9E532DCAA6";
 	setAttr ".cdl" 2;
 	setAttr -s 3 ".dli[1:2]"  1 2;
 	setAttr -s 3 ".dli";
@@ -83559,7 +83559,7 @@ createNode displayLayer -n "defaultLayer";
 	rename -uid "2BCBD236-4A81-5B08-6E73-8F92576CDDC9";
 	setAttr ".ufem" -type "stringArray" 0  ;
 createNode renderLayerManager -n "renderLayerManager";
-	rename -uid "0C197BB1-4A92-B230-4059-9D86C3168812";
+	rename -uid "41F55EFC-412F-4121-F997-978994F90856";
 createNode renderLayer -n "defaultRenderLayer";
 	rename -uid "AD1E8622-48CB-EA5B-E964-058EC596B40E";
 	setAttr ".g" yes;
